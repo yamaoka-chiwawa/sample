@@ -1,0 +1,47 @@
+=== TitleScene.ccbi ===
+Sequences:
+  [0] "Default Timeline" (duration: 10, id: 0) [AUTO-PLAY]
+
+Node: TitleScene
+  Properties:
+    contentSize = (100%, 100%) type=PERCENT (SIZE)
+    anchorPoint = (0.5, 0.5) (POINT)
+    scale = (1, 1) type=ABSOLUTE (SCALE_LOCK)
+    ignoreAnchorPointForPosition = True (CHECK)
+    touchEnabled = True (CHECK, platform: IOS)
+    mouseEnabled = True (CHECK, platform: MAC)
+  Children:
+    Node: CCSprite
+      Properties:
+        position = (49.69, 50) type=PERCENT (POSITION)
+        anchorPoint = (0.5, 0.5) (POINT)
+        scale = (1, 1) type=ABSOLUTE (SCALE_LOCK)
+        ignoreAnchorPointForPosition = False (CHECK)
+        displayFrame = "title_bg.png" (SPRITEFRAME)
+    Node: CCControlButton (memberVar: mStartControlButton, assign: DOCUMENT_ROOT)
+      Properties:
+        position = (50.32, 20.32) type=PERCENT (POSITION)
+        anchorPoint = (0.5, 0.5) (POINT)
+        scale = (1, 1) type=ABSOLUTE (SCALE_LOCK)
+        ignoreAnchorPointForPosition = False (CHECK)
+        ccControl = "tappedStartButton" target=DOCUMENT_ROOT events=32 (BLOCK_CONTROL)
+        enabled = True (CHECK)
+        title|1 = "START" (STRING)
+        titleTTF|1 = "Helvetica" (FONT_TTF)
+        titleTTFSize|1 = 36 type=MULTIPLY_RESOLUTION (FLOAT_SCALE)
+        labelAnchorPoint = (0.5, 0.5) (POINT)
+        preferedSize = (80%, 10%) type=PERCENT (SIZE)
+        zoomOnTouchDown = True (CHECK)
+        backgroundSpriteFrame|1 = "freebu32_4.png" (SPRITEFRAME)
+        titleColor|1 = (255, 255, 255) (COLOR3)
+        backgroundSpriteFrame|2 = "freebu32_2.png" (SPRITEFRAME)
+        titleColor|2 = (255, 255, 255) (COLOR3)
+        backgroundSpriteFrame|3 = "freebu32_4.png" (SPRITEFRAME)
+        titleColor|3 = (255, 255, 255) (COLOR3)
+    Node: CCSprite
+      Properties:
+        position = (49.69, 72.69) type=PERCENT (POSITION)
+        anchorPoint = (0.5, 0.5) (POINT)
+        scale = (0.5, 0.5) type=ABSOLUTE (SCALE_LOCK)
+        ignoreAnchorPointForPosition = False (CHECK)
+        displayFrame = "title_logo.png" (SPRITEFRAME)
